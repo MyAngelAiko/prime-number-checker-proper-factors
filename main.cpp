@@ -12,9 +12,6 @@ int main() {
             std::cout << i << " is a factor of "<< number << std::endl;
             factors.push_back(i);
         }
-        else {
-            return 0;
-        }
     }
 
     if (factors.empty() == true) {
@@ -22,7 +19,7 @@ int main() {
     }
     else {
         std::cout << "The following numbers are proper factors of " << number << ": ";
-        for (char i: factors)
+        for (int i: factors)
             std::cout << i << ' ';
     }
 }
